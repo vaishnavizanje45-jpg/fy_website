@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="तनिष्क कन्स्ट्रक्शन, अहिल्यानगर - बांधकाम, प्लॅनिंग, 3D प्लॅन, रिनोव्हेशन आणि प्लॉट डेव्हलपमेंट.">
+<title>तनिष्क कन्स्ट्रक्शन | अहिल्यानगर</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<style>
+:root{--dark:#263238;--dark2:#37474f;--orange:#d97732;--light:#f4f5f5;--text:#263238;--muted:#657278;--line:#dfe4e5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{font-family:Mukta,sans-serif;color:var(--text);line-height:1.65;background:#fff}
+a{text-decoration:none;color:inherit}
+.container{width:min(1080px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{min-height:72px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:42px;height:42px;background:var(--dark);color:#fff;display:grid;place-items:center;font-weight:800;border-radius:4px}
+.brand b{font-family:'Tiro Devanagari Marathi',serif;font-size:1.25rem;font-weight:400}
+.links{display:flex;gap:24px;align-items:center;font-weight:600}
+.links a:hover{color:var(--orange)}
+.btn{display:inline-block;background:var(--orange);color:#fff;padding:10px 19px;border-radius:4px;font-weight:700}
+.btn:hover{background:#b95e21}
+.menu{display:none;background:none;border:0;font-size:26px;color:var(--dark)}
+.hero{background:var(--dark);color:#fff}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center;padding:62px 0}
+.kicker{color:#e8a36f;font-weight:700;letter-spacing:1px;font-size:.85rem;margin-bottom:10px}
+h1,h2,h3{font-family:'Tiro Devanagari Marathi',serif;font-weight:400;line-height:1.35}
+h1{font-size:clamp(2rem,4.5vw,3.35rem);margin-bottom:14px}
+.hero p{color:#e0e5e7;font-size:1.08rem;max-width:520px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:23px}
+.btn.light{background:transparent;border:1px solid #aab5b9}
+.hero-photo{width:100%;height:340px;object-fit:cover;border-radius:4px;border:5px solid #ffffff18}
+.section{padding:65px 0}
+.section-title{text-align:center;margin:0 auto 34px;max-width:680px}
+.section-title h2{font-size:2.2rem;margin-bottom:8px}
+.section-title p,.muted{color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.service{border:1px solid var(--line);padding:22px 18px;border-top:3px solid var(--orange);background:#fff}
+.service .num{font-size:.85rem;color:var(--orange);font-weight:800}
+.service h3{font-size:1.22rem;margin:8px 0}
+.service p{font-size:.95rem;color:var(--muted)}
+.about{background:var(--light)}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
+.about-photo{height:330px;width:100%;object-fit:cover}
+.about h2{font-size:2.15rem;margin-bottom:12px}
+.about p{color:var(--muted);margin:10px 0}
+.contact{background:var(--dark);color:#fff}
+.contact .section-title p{color:#cbd3d6}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.contact-box{background:var(--dark2);padding:25px;border:1px solid #ffffff20}
+.contact-box h3{font-size:1.35rem;margin-bottom:12px}
+.contact-box p{color:#e0e5e7;margin:8px 0}
+.contact-box a:not(.btn){color:#fff;text-decoration:underline}
+.contact .btn.secondary{background:transparent;border:1px solid #aab5b9;margin-left:8px}
+footer{text-align:center;background:#1d272b;color:#cbd3d6;padding:17px;font-size:.9rem}
+@media(max-width:800px){.services{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:24px}.hero-photo{height:290px}}
+@media(max-width:650px){
+ .menu{display:block}.links{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 4%;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:12px}
+ .links.open{display:flex}.links .btn{text-align:center}
+ .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}
+ .hero-grid{padding:45px 0}.hero-photo{height:230px}
+ .section{padding:50px 0}.section-title h2,.about h2{font-size:1.8rem}
+ .services{grid-template-columns:1fr 1fr;gap:10px}.service{padding:17px 13px}
+}
+@media(max-width:390px){.services{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#home"><span class="logo">TC</span><b>तनिष्क कन्स्ट्रक्शन</b></a>
+  <button class="menu" onclick="document.querySelector('.links').classList.toggle('open')" aria-label="मेन्यू">☰</button>
+  <nav class="links">
+   <a href="#home">मुख्यपृष्ठ</a><a href="#services">आमच्या सेवा</a><a href="#about">आमच्याबद्दल</a><a href="#contact">संपर्क</a>
+   <a class="btn" href="tel:+917499301640">कॉल करा</a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="container hero-grid">
+  <div>
+   <div class="kicker">TANISHK CONSTRUCTION · AHILYANAGAR</div>
+   <h1>मजबूत बांधकाम, विश्वासाची साथ.</h1>
+   <p>मटेरियलसह उत्कृष्ट दर्जाची बांधकामे. घराचे नियोजन, ३डी प्लॅन, रिनोव्हेशन आणि प्लॉट डेव्हलपमेंटसाठी संपर्क साधा.</p>
+   <div class="actions">
+    <a class="btn" href="tel:+917499301640">फोन करा</a>
+    <a class="btn light" href="https://wa.me/917499301640" target="_blank" rel="noopener">WhatsApp</a>
+   </div>
+  </div>
+  <img class="hero-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" alt="बांधकाम सुरू असलेली इमारत" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80'">
+ </div>
+</section>
+<section class="section" id="services">
+ <div class="container">
+  <div class="section-title"><div class="kicker">आमच्या सेवा</div><h2>आम्ही देत असलेल्या सेवा</h2><p>तुमच्या गरजेनुसार बांधकाम आणि विकासाशी संबंधित सेवा.</p></div>
+  <div class="services">
+   <article class="service"><span class="num">01</span><h3>प्लॅनिंग</h3><p>तुमच्या गरजेनुसार घराचे नियोजन आणि आराखडा.</p></article>
+   <article class="service"><span class="num">02</span><h3>३डी प्लॅन मंजुरी</h3><p>घराचा ३डी आराखडा आणि प्लॅन मंजुरी.</p></article>
+   <article class="service"><span class="num">03</span><h3>घराचे रिनोव्हेशन</h3><p>जुन्या घराचे नूतनीकरण आणि दुरुस्ती.</p></article>
+   <article class="service"><span class="num">04</span><h3>प्लॉट डेव्हलपमेंट</h3><p>प्लॉटचा योजनाबद्ध विकास.</p></article>
+  </div>
+ </div>
+</section>
+<section class="section about" id="about">
+ <div class="container about-grid">
+  <img class="about-photo" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" alt="बांधकामाच्या ठिकाणी काम करणारे कामगार">
+  <div><div class="kicker">आमच्याबद्दल</div><h2>कामात गुणवत्ता, नात्यात विश्वास</h2>
+   <p>तनिष्क कन्स्ट्रक्शन, अहिल्यानगर येथे बांधकामाशी संबंधित सेवा दिल्या जातात. तुमच्या गरजा समजून घेऊन प्रकल्पाचे नियोजन करण्यासाठी आमच्याशी चर्चा करा.</p>
+   <p>प्लॅनिंगपासून रिनोव्हेशन आणि प्लॉट डेव्हलपमेंटपर्यंत तुमच्या कामासाठी संपर्क साधा.</p>
+   <a class="btn" href="#contact">संपर्क करा</a>
+  </div>
+ </div>
+</section>
+<section class="section contact" id="contact">
+ <div class="container">
+  <div class="section-title"><div class="kicker">संपर्क</div><h2>तुमच्या कामाबद्दल चर्चा करा</h2><p>अधिक माहितीसाठी आजच संपर्क साधा.</p></div>
+  <div class="contact-grid">
+   <div class="contact-box"><h3>संपर्क माहिती</h3><p><strong>संपर्क व्यक्ती:</strong> रोहन ढवण</p><p><strong>फोन:</strong> <a href="tel:+917499301640">7499301640</a></p><p><strong>ऑफिस:</strong> ढवणवस्ती, तपोवन रोड, सावेडी, अहिल्यानगर</p></div>
+   <div class="contact-box"><h3>आमच्याशी बोला</h3><p>बांधकाम, प्लॅनिंग किंवा रिनोव्हेशनसाठी चौकशी करा.</p><div class="actions"><a class="btn" href="tel:+917499301640">कॉल करा</a><a class="btn secondary" href="https://wa.me/917499301640" target="_blank" rel="noopener">WhatsApp</a></div><p><a href="https://www.google.com/maps/search/?api=1&query=Dhawan+Vasti+Tapovan+Road+Savedi+Ahilyanagar" target="_blank" rel="noopener">Google Maps वर पत्ता पहा ↗</a></p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>© <span id="year">2026</span> तनिष्क कन्स्ट्रक्शन, अहिल्यानगर. सर्व हक्क राखीव.</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
